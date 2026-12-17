@@ -11,7 +11,7 @@ your own sensor on the I²C connector.
 
 | Library | What it does |
 | --- | --- |
-| [`chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display`](../chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display/README.md) | the screen, touch and LVGL — **start here** |
+| [`chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display`](https://github.com/chipguyhere/ESP32-S3-Touch-LCD-7-7B_display/blob/main/README.md) | the screen, touch and LVGL — **start here** |
 | `chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_board` (this one) | the shared I²C bus, the helper chip, which board it is, battery, brightness |
 
 ---

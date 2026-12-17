@@ -20,7 +20,7 @@ overvoltage). Items 17–23 are the -7's own.
    of core 1 depending on how much is moving. Running Arduino on core 0 leaves
    LVGL a core of its own. Lower refresh rates free CPU, but the panel's black
    areas visibly flicker below about 30 Hz.
-   → [display README-engineering.md](../chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display/README-engineering.md#the-shape-of-it)
+   → [display README-engineering.md](https://github.com/chipguyhere/ESP32-S3-Touch-LCD-7-7B_display/blob/main/README-engineering.md#the-shape-of-it)
 
 3. **Nothing can turn the board off.** There is no power switch, no PMIC and no
    load switch. On battery the board runs until the cell is unplugged or the
@@ -89,7 +89,7 @@ overvoltage). Items 17–23 are the -7's own.
     brief bands of rows out of place: up to about 15 a second while scrolling a
     picture held in PSRAM. With Arduino on core 1 the two take turns and the
     bands don't appear. Keep PSRAM-heavy sketches on core 1.
-    → [display README-engineering.md](../chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display/README-engineering.md#why-core-1-for-all-the-psram-work)
+    → [display README-engineering.md](https://github.com/chipguyhere/ESP32-S3-Touch-LCD-7-7B_display/blob/main/README-engineering.md#why-core-1-for-all-the-psram-work)
 
 16. **Drawing is done in software, and wide motion is slow at full resolution.**
     LVGL draws every pixel with the CPU. Scrolling a list of text across much of
@@ -97,7 +97,7 @@ overvoltage). Items 17–23 are the -7's own.
     core 0, and slower on core 1. The optional half-resolution mode (512×300,
     scaled up smoothly) brings that to about 19–28, at the cost of softer small
     text.
-    → [display README-engineering.md](../chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display/README-engineering.md#where-lvgls-time-goes)
+    → [display README-engineering.md](https://github.com/chipguyhere/ESP32-S3-Touch-LCD-7-7B_display/blob/main/README-engineering.md#where-lvgls-time-goes)
 
 ## ESP32-S3-Touch-LCD-7, and both boards
 
@@ -106,7 +106,7 @@ overvoltage). Items 17–23 are the -7's own.
     picture, and 12 MHz itself only works from some cold starts. The driver
     raises any request below 13 MHz to 13 MHz (about 32 Hz refresh), so the -7
     can't trade refresh rate for CPU time the way the -7B can.
-    → [display README-engineering.md](../chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display/README-engineering.md#refresh-rate)
+    → [display README-engineering.md](https://github.com/chipguyhere/ESP32-S3-Touch-LCD-7-7B_display/blob/main/README-engineering.md#refresh-rate)
 
 18. **-7: the backlight is on or off, and there is no battery reading.** Its
     CH422G expander has no PWM and no ADC. `setBacklight()` treats any level

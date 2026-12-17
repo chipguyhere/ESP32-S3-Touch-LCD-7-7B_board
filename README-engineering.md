@@ -11,7 +11,7 @@ complete reading of the schematic — every part, pin and net — lives in
 [schematic-description-7B.md](schematic-description-7B.md); this file keeps only the
 analysis and cites it by section (§). The display driver's internals are in the
 display library's
-[README-engineering.md](../chipguy_Waveshare-ESP32-S3-Touch-LCD-7-7B_display/README-engineering.md).
+[README-engineering.md](https://github.com/chipguyhere/ESP32-S3-Touch-LCD-7-7B_display/blob/main/README-engineering.md).
 
 ## Telling the two boards apart
 
